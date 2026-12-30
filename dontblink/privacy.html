@@ -1,213 +1,194 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<!--
+  Don't Blink: Dark Runner gizlilik politikasi.
+  Yayinlandigi yer: https://alitechit.com/dontblink/privacy.html
+  (alitechit-site deposunda dontblink/privacy.html). Kaynagi bu dosya;
+  degisiklik once burada yapilir, sonra site deposuna kopyalanir.
+-->
+<html lang="tr">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Privacy Policy — Don't Blink: Dark Runner</title>
-    <meta name="description"
-        content="Privacy policy for the Don't Blink: Dark Runner mobile game by AliTechIT." />
-    <style>
-        :root {
-            --bg: #0a1020;
-            --bg2: #0d1424;
-            --panel: #111b30;
-            --border: #1f3052;
-            --text: #d8e2f2;
-            --muted: #93a4c4;
-            --accent: #27e0c8;
-            --title: #b6f04a;
-        }
-
-        * { box-sizing: border-box; }
-
-        body {
-            margin: 0;
-            background: radial-gradient(120% 80% at 50% 0%, #14223a 0%, var(--bg) 55%, #060a14 100%);
-            color: var(--text);
-            font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.65;
-            min-height: 100vh;
-        }
-
-        .wrap {
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 48px 22px 80px;
-        }
-
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-            color: var(--accent);
-            margin-bottom: 8px;
-        }
-
-        .eye {
-            width: 26px;
-            height: 16px;
-            border-radius: 50%;
-            background: radial-gradient(circle at 50% 50%, #6affe8 0%, #27e0c8 45%, #0c5c52 100%);
-            box-shadow: 0 0 14px rgba(39, 224, 200, 0.6);
-            position: relative;
-        }
-
-        .eye::after {
-            content: "";
-            position: absolute;
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: #06151a;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-        }
-
-        h1 {
-            font-size: 2rem;
-            margin: 6px 0 4px;
-            color: #fff;
-        }
-
-        .sub {
-            color: var(--muted);
-            margin: 0 0 28px;
-            font-size: 0.95rem;
-        }
-
-        .card {
-            background: linear-gradient(180deg, var(--panel), var(--bg2));
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 22px 26px;
-            margin-bottom: 18px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
-        }
-
-        h2 {
-            font-size: 1.18rem;
-            color: #fff;
-            margin: 4px 0 10px;
-        }
-
-        a { color: var(--accent); }
-
-        ul { padding-left: 20px; }
-
-        li { margin-bottom: 6px; }
-
-        .muted { color: var(--muted); }
-
-        code {
-            background: #0c1526;
-            border: 1px solid var(--border);
-            border-radius: 5px;
-            padding: 1px 6px;
-            font-size: 0.9em;
-        }
-
-        footer {
-            text-align: center;
-            color: var(--muted);
-            font-size: 0.85rem;
-            margin-top: 28px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don't Blink: Gizlilik politikası / Privacy policy</title>
+<meta name="description" content="Don't Blink: Dark Runner gizlilik politikası. Privacy policy for the Don't Blink: Dark Runner game by AliTechIT.">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #070a14;
+    --panel: #0c1222;
+    --border: rgba(255, 196, 120, .22);
+    --text: #f2ece0;
+    --muted: #9aa3b8;
+    --amber: #ffbe5c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(120% 70% at 50% 0%, #141d36 0%, var(--bg) 60%);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh;
+  }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 18px 64px; }
+  .ust { color: var(--amber); font-weight: 700; letter-spacing: .08em; font-size: .85rem; }
+  h1 { font-size: 1.8rem; margin: 6px 0 4px; }
+  h2 { font-size: 1.25rem; color: #ffd08a; margin: 4px 0 10px; }
+  h3 { font-size: 1.02rem; color: #ffd08a; margin: 18px 0 6px; }
+  .alt { color: var(--muted); margin: 0 0 22px; }
+  nav a { color: var(--amber); margin-right: 14px; }
+  section {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px 22px;
+    margin: 18px 0;
+  }
+  ul, ol { padding-left: 1.3rem; }
+  li { margin: 6px 0; }
+  a { color: var(--amber); }
+  footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 28px; }
+</style>
 </head>
-
 <body>
-    <div class="wrap">
-        <div class="badge"><span class="eye"></span> DON'T BLINK · DARK RUNNER</div>
-        <h1>Privacy Policy</h1>
-        <p class="sub">Last updated: June 19, 2026</p>
+<main>
+  <div class="ust">DON'T BLINK · DARK RUNNER</div>
+  <h1>Gizlilik politikası / Privacy policy</h1>
+  <p class="alt">Yürürlük tarihi / Effective date: 30 Aralık 2026 / December 30, 2026 (sürüm / version 1.1)</p>
+  <nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
 
-        <div class="card">
-            <p>This Privacy Policy explains how the mobile game <strong>Don't Blink: Dark Runner</strong>
-                (package <code>com.alitechit.games.dontblink</code>, the "Game"), published by
-                <strong>AliTechIT</strong> ("we", "us"), handles information. By playing the Game you
-                agree to this policy.</p>
-            <p class="muted">Short version: we don't ask for your email, password, or real identity. The
-                only data the Game stores is the nickname you choose for the leaderboard and your best
-                score.</p>
-        </div>
+  <section id="tr" lang="tr">
+    <h2>Türkçe</h2>
+    <p>Bu politika, AliTechIT tarafından yayınlanan Don't Blink: Dark Runner oyununun
+    (paket adı com.alitechit.games.dontblink, web sürümü alitechit.com/dontblink) bilgileri nasıl
+    işlediğini anlatır.</p>
+    <p><strong>Kısaca:</strong> oyun yalnızca skor tablosu için gereken bilgileri tutar: bir hesap
+    kimliği, skor tablosunda görünen ismin ve en iyi skorun. Reklam, takip ya da analiz aracı yoktur.</p>
 
-        <div class="card">
-            <h2>Information we collect</h2>
-            <ul>
-                <li><strong>Display name (nickname):</strong> a name you type when you save a score. It is
-                    optional — if you skip it, a random name like "Wanderer123" is generated. Please do not
-                    enter real personal information as your nickname, since it is shown publicly on the
-                    leaderboard.</li>
-                <li><strong>Best score:</strong> your highest score, stored so it can appear on the global
-                    leaderboard.</li>
-                <li><strong>Anonymous game ID:</strong> when you first play, the Game signs in
-                    anonymously and receives a random anonymous identifier so your score can be linked to
-                    your device. This is <em>not</em> tied to your Google account, email, or real name.</li>
-            </ul>
-            <p>We do <strong>not</strong> collect your name, email address, phone number, precise location,
-                contacts, photos, or device advertising identifiers. The Game contains <strong>no ads</strong>
-                and <strong>no third-party analytics or tracking SDKs</strong>.</p>
-        </div>
+    <h3>Toplanan bilgiler</h3>
+    <ul>
+      <li><strong>Oyun hesabı kimliği:</strong> oyunu ilk açtığında Google Firebase senin için anonim bir
+        hesap oluşturur ve ona rastgele bir kimlik verir. Bu kimlik e-postana, telefon numarana ya da gerçek
+        adına bağlı değildir.</li>
+      <li><strong>Google Play Games oyuncu kimliği ve adı</strong> (Android, isteğe bağlı): Google Play
+        Games ile giriş yaparsan oyun hesabın Play Games oyuncu kimliğine bağlanır ve Play Games adın
+        varsayılan skor tablosu ismin olur.</li>
+      <li><strong>Game Center oyuncu kimliği ve takma adı</strong> (gelecek iOS sürümü, isteğe bağlı):
+        Game Center ile giriş yaparsan aynı şekilde kullanılır.</li>
+      <li><strong>Skor tablosu ismi:</strong> Ayarlar'dan kendin seçebilirsin. İsim vermek isteğe bağlıdır;
+        isim vermeden de oynayabilirsin.</li>
+      <li><strong>En iyi skor.</strong></li>
+    </ul>
+    <p><strong>Herkese açık olanlar:</strong> skor tablosu ismin ve en iyi skorun oyundaki küresel skor
+    tablosunda herkes tarafından görülür. Kimlikler görünmez.</p>
+    <p><strong>Toplanmayanlar:</strong> e-posta, telefon numarası, konum, rehber, fotoğraf, reklam
+    kimliği. Oyunda reklam, takip ve üçüncü taraf analiz aracı yoktur. Ses ayarların, dil tercihin ve
+    cihazdaki en iyi skorun yalnızca cihazında saklanır.</p>
 
-        <div class="card">
-            <h2>How we use the information</h2>
-            <ul>
-                <li>To display the global high-score leaderboard inside the Game.</li>
-                <li>To remember your best score and chosen nickname between sessions.</li>
-            </ul>
-            <p>We do not sell, rent, or share your information for advertising or marketing.</p>
-        </div>
+    <h3>Bilgilerin kullanımı</h3>
+    <p>Yalnızca skor tablosunu göstermek, en iyi skorunu ve ismini hatırlamak ve aynı ismin iki oyuncuya
+    verilmesini önlemek için. Bilgiler satılmaz, kiralanmaz, reklam için paylaşılmaz.</p>
 
-        <div class="card">
-            <h2>Service providers</h2>
-            <p>The leaderboard and anonymous sign-in are powered by <strong>Google Firebase</strong>
-                (Firebase Authentication and Cloud Firestore). The data described above is stored on
-                Google's servers on our behalf. Google's handling of this data is governed by the
-                <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">
-                    Firebase Privacy and Security</a> terms and the
-                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-                    Google Privacy Policy</a>.</p>
-        </div>
+    <h3>Üçüncü taraflar</h3>
+    <ul>
+      <li><strong>Google Firebase</strong> (Firebase Authentication ve Cloud Firestore): hesap ve skor
+        tablosu verileri Google'ın sunucularında bizim adımıza saklanır.
+        <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik</a>,
+        <a href="https://policies.google.com/privacy">Google gizlilik politikası</a>.</li>
+      <li><strong>Google Play Games</strong> (Android): girişi Google sağlar.
+        <a href="https://policies.google.com/privacy">Google gizlilik politikası</a>.</li>
+      <li><strong>Apple Game Center</strong> (iOS): girişi Apple sağlar.
+        <a href="https://www.apple.com/legal/privacy/">Apple gizlilik politikası</a>.</li>
+    </ul>
 
-        <div class="card">
-            <h2>Network access</h2>
-            <p>The Game requests Internet permission solely to sync scores with the leaderboard. No other
-                network activity takes place.</p>
-        </div>
+    <h3>Saklama ve silme</h3>
+    <p>Skor tablosu verileri sen silene kadar saklanır. Silmek için:</p>
+    <ol>
+      <li>Oyunda <strong>Ayarlar &gt; Skor verilerimi sil</strong>'e dokun ve onayla. Skor tablosu satırın,
+        ayırdığın isim ve oyun hesabın hemen silinir.</li>
+      <li>Ya da <a href="https://alitechit.com/dontblink/delete.html">alitechit.com/dontblink/delete.html</a>
+        sayfasındaki yolu izle ya da <a href="mailto:aekremsan@gmail.com">aekremsan@gmail.com</a> adresine
+        skor tablosu isminle e-posta gönder; en geç 30 gün içinde silinir.</li>
+    </ol>
+    <p>Google Play Games ve Game Center hesapların Google'a ve Apple'a aittir; oyun yalnızca kendi verisini
+    siler.</p>
 
-        <div class="card">
-            <h2>Data retention &amp; deletion</h2>
-            <p>Leaderboard entries are kept so the rankings remain available. If you would like your
-                nickname and score removed from the leaderboard, email us at the address below with a
-                description of your entry (e.g. your nickname and approximate score) and we will delete it.</p>
-        </div>
+    <h3>Çocuklar</h3>
+    <p>Oyun genel kitleye uygundur ve çocuklardan bilerek kişisel bilgi toplamaz. Skor tablosu isminde
+    gerçek adını kullanma; uygunsuz isimler oyun tarafından reddedilir.</p>
 
-        <div class="card">
-            <h2>Children's privacy</h2>
-            <p>The Game is suitable for a general audience and does not knowingly collect personal
-                information from children. Because the only stored values are a self-chosen nickname and a
-                score, no personal data needs to be provided to play.</p>
-        </div>
+    <h3>Değişiklikler ve iletişim</h3>
+    <p>Bu politika değişirse yukarıdaki tarih güncellenir. Sorular için:
+    <a href="mailto:aekremsan@gmail.com">aekremsan@gmail.com</a> ·
+    <a href="https://alitechit.com">alitechit.com</a></p>
+  </section>
 
-        <div class="card">
-            <h2>Changes to this policy</h2>
-            <p>We may update this policy from time to time. Material changes will be reflected by updating
-                the "Last updated" date at the top of this page.</p>
-        </div>
+  <section id="en" lang="en">
+    <h2>English</h2>
+    <p>This policy explains how the game Don't Blink: Dark Runner (package com.alitechit.games.dontblink,
+    web version at alitechit.com/dontblink), published by AliTechIT, handles information.</p>
+    <p><strong>Short version:</strong> the game only keeps what the leaderboard needs: an account ID, the
+    name shown on the leaderboard and your best score. There are no ads, no tracking and no analytics.</p>
 
-        <div class="card">
-            <h2>Contact</h2>
-            <p>Questions or deletion requests:<br>
-                <a href="mailto:aekremsan@gmail.com">aekremsan@gmail.com</a><br>
-                <a href="https://alitechit.com" target="_blank" rel="noopener">alitechit.com</a> — AliTechIT</p>
-        </div>
+    <h3>Information we collect</h3>
+    <ul>
+      <li><strong>Game account ID:</strong> when you first open the game, Google Firebase creates an
+        anonymous account for you with a random ID. It is not linked to your email, phone number or real
+        name.</li>
+      <li><strong>Google Play Games player ID and name</strong> (Android, optional): if you sign in with
+        Google Play Games, your game account is linked to your Play Games player ID and your Play Games
+        name becomes your default leaderboard name.</li>
+      <li><strong>Game Center player ID and alias</strong> (upcoming iOS version, optional): used the same
+        way if you sign in with Game Center.</li>
+      <li><strong>Leaderboard name:</strong> you can choose it yourself in Settings. Giving a name is
+        optional; you can play without one.</li>
+      <li><strong>Best score.</strong></li>
+    </ul>
+    <p><strong>What is public:</strong> your leaderboard name and best score are visible to everyone on the
+    global leaderboard in the game. IDs are never shown.</p>
+    <p><strong>What we do not collect:</strong> email, phone number, location, contacts, photos or
+    advertising IDs. The game has no ads, no tracking and no third-party analytics. Your sound settings,
+    language and on-device best score are stored only on your device.</p>
 
-        <footer>© 2026 AliTechIT · Don't Blink: Dark Runner</footer>
-    </div>
+    <h3>How we use it</h3>
+    <p>Only to show the leaderboard, to remember your best score and name, and to make sure two players
+    cannot have the same name. We do not sell, rent or share this information for advertising.</p>
+
+    <h3>Third parties</h3>
+    <ul>
+      <li><strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore): account and
+        leaderboard data are stored on Google's servers on our behalf.
+        <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>,
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+      <li><strong>Google Play Games</strong> (Android): sign-in is provided by Google.
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+      <li><strong>Apple Game Center</strong> (iOS): sign-in is provided by Apple.
+        <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+    </ul>
+
+    <h3>Retention and deletion</h3>
+    <p>Leaderboard data is kept until you delete it. To delete it:</p>
+    <ol>
+      <li>In the game, tap <strong>Settings &gt; Delete my leaderboard data</strong> and confirm. Your
+        leaderboard entry, your reserved name and your game account are deleted right away.</li>
+      <li>Or follow <a href="https://alitechit.com/dontblink/delete.html">alitechit.com/dontblink/delete.html</a>,
+        or email <a href="mailto:aekremsan@gmail.com">aekremsan@gmail.com</a> with your leaderboard name;
+        it will be deleted within 30 days.</li>
+    </ol>
+    <p>Your Google Play Games and Game Center accounts belong to Google and Apple; the game only deletes
+    its own data.</p>
+
+    <h3>Children</h3>
+    <p>The game is suitable for a general audience and does not knowingly collect personal information
+    from children. Please do not use your real name as your leaderboard name; inappropriate names are
+    rejected by the game.</p>
+
+    <h3>Changes and contact</h3>
+    <p>If this policy changes, the date above is updated. Questions:
+    <a href="mailto:aekremsan@gmail.com">aekremsan@gmail.com</a> ·
+    <a href="https://alitechit.com">alitechit.com</a></p>
+  </section>
+
+  <footer>© 2026 AliTechIT · Don't Blink: Dark Runner</footer>
+</main>
 </body>
-
 </html>
